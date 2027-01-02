@@ -24,3 +24,5 @@ jobs:
           uv run --no-sync ruff format --check .
       - name: Test
         run: uv run --no-sync pytest
+      - name: Download the series and verify its checksum
+        run: uv run --no-sync demand-data
