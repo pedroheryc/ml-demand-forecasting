@@ -16,6 +16,9 @@ dev = [
     "ruff>=0.6",
 ]
 
+[project.scripts]
+demand-data = "demand_forecasting.cli:main"
+
 [build-system]
 requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
